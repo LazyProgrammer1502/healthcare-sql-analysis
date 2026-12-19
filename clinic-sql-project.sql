@@ -1,0 +1,21 @@
+create database clinic;
+use clinic;
+show tables;
+
+select status, count(*) from appointments group by status;
+SELECT SUM(status = 'No-Show') * 100.0 / COUNT(*) AS no_show_rate FROM appointments;
+SELECT DISTINCT status, LENGTH(status) FROM appointments;
+select d.doctor_name, count(*) as total_appointments from appointments a join doctors d on a.doctor_id = d.doctor_id group by d.doctor_name order by total_appointments desc;
+select sum(a.status = 'No-Show') * 100.0 / count(*) as no_show_rate, d.doctor_name, count(*) as total_appointments from appointments a join doctors d on a.doctor_id = d.doctor_id group by d.doctor_name order by no_show_rate desc;
+select month(appointment_date) as month_no, count(*) as total_appointments from appointments group by month(appointment_date) order by month_no;
+select dayname(appointment_date) as week_no, sum(status = 'No-Show') * 100.0 / count(*) as no_show_rate, count(*) as totalappointments from appointments group by dayname(appointment_date) order by no_show_rate desc; 
+select claim_status, sum(amount) from billing group by claim_status;
+select denial_reason, sum(amount) as deny_amount from billing where claim_status = 'Denied' group by denial_reason order by deny_amount desc;
+select city, COUNT(*) AS total_patients FROM patients GROUP BY city ORDER BY total_patients DESC;
+select count(*) as no_insurance from patients where insurance_provider = 'None';
+select case when age <= 18 then '0-18' when age <= 40 then '19-40' when age <= 60 then '41-60' else '60+' end as age_group, count(*) as total_patients from patients group by age_group order by age_group;
+select concat(p.first_name, ' ', p.last_name) as patient_name, count(*) as total_appointments from appointments a join patients p on a.patient_id = p.patient_id group by p.patient_id, patient_name order by total_appointments desc limit 10;
+select d.specialty, sum(b.amount) as billing_amount from appointments a join billing b on a.appointment_id = b.appointment_id join doctors d on a.doctor_id = d.doctor_id where b.claim_status = 'Approved' group by d.specialty order by billing_amount desc;
+select d.doctor_name, count(*) as total_appointments from appointments a join doctors d on a.doctor_id = d.doctor_id group by doctor_name having count(*) > 250 order by total_appointments desc;
+select bill_id, amount, claim_status from billing where amount > (select avg(amount) from billing) order by amount desc;
+SELECT d.doctor_name, COUNT(*) AS total_appointments, RANK() OVER (ORDER BY COUNT(*) DESC) AS doctor_rank FROM appointments a JOIN doctors d ON a.doctor_id = d.doctor_id GROUP BY d.doctor_name ORDER BY doctor_rank;

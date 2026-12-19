@@ -1,0 +1,301 @@
+patient_id,first_name,last_name,gender,age,city,insurance_provider
+1,Bilal,Malik,Male,4,Karachi,None
+2,Amna,Ahmed,Male,14,Faisalabad,None
+3,Ali,Malik,Female,5,Karachi,State Life
+4,Amna,Shah,Male,72,Karachi,EFU Health
+5,Ahmed,Ali,Female,76,Multan,Jubilee
+6,Hassan,Malik,Female,44,Islamabad,Jubilee
+7,Ayesha,Raza,Male,12,Islamabad,Adamjee
+8,Saad,Butt,Female,6,Lahore,None
+9,Hira,Chaudhry,Female,11,Islamabad,None
+10,Zainab,Hussain,Male,9,Lahore,State Life
+11,Bilal,Iqbal,Male,13,Multan,Adamjee
+12,Noor,Malik,Female,21,Multan,Jubilee
+13,Rabia,Ali,Female,83,Faisalabad,State Life
+14,Hamza,Hussain,Male,21,Multan,Adamjee
+15,Zainab,Khan,Male,42,Islamabad,State Life
+16,Usman,Chaudhry,Female,35,Multan,State Life
+17,Mahnoor,Shah,Female,28,Multan,None
+18,Hassan,Malik,Female,19,Multan,Jubilee
+19,Shahzaib,Shah,Female,75,Islamabad,Adamjee
+20,Mahnoor,Ahmed,Male,18,Lahore,None
+21,Maryam,Shah,Male,20,Faisalabad,None
+22,Rabia,Iqbal,Male,50,Faisalabad,Adamjee
+23,Ayesha,Butt,Female,71,Islamabad,State Life
+24,Iqra,Ali,Female,15,Rawalpindi,Jubilee
+25,Maryam,Butt,Male,34,Lahore,None
+26,Rabia,Malik,Female,82,Karachi,None
+27,Talha,Khan,Female,21,Faisalabad,None
+28,Ayesha,Raza,Female,63,Islamabad,State Life
+29,Shahzaib,Ahmed,Male,8,Lahore,EFU Health
+30,Hassan,Ali,Female,9,Multan,None
+31,Bilal,Butt,Female,71,Faisalabad,EFU Health
+32,Usman,Hussain,Female,28,Rawalpindi,None
+33,Saad,Ahmed,Female,57,Karachi,None
+34,Ahmed,Chaudhry,Male,9,Faisalabad,Jubilee
+35,Ahmed,Ahmed,Male,76,Multan,EFU Health
+36,Fatima,Raza,Male,30,Lahore,State Life
+37,Mahnoor,Malik,Male,36,Faisalabad,None
+38,Mahnoor,Malik,Male,74,Rawalpindi,None
+39,Ayesha,Shah,Female,25,Islamabad,State Life
+40,Fatima,Ahmed,Female,53,Lahore,Adamjee
+41,Zainab,Malik,Female,44,Karachi,State Life
+42,Maryam,Hussain,Female,18,Rawalpindi,Adamjee
+43,Amna,Ahmed,Male,10,Lahore,Adamjee
+44,Maryam,Shah,Male,12,Rawalpindi,EFU Health
+45,Fatima,Ali,Female,28,Rawalpindi,Adamjee
+46,Saad,Hussain,Male,50,Rawalpindi,Jubilee
+47,Hira,Malik,Female,20,Lahore,EFU Health
+48,Fatima,Chaudhry,Male,41,Rawalpindi,State Life
+49,Ali,Ali,Male,8,Lahore,None
+50,Ayesha,Chaudhry,Male,31,Karachi,Adamjee
+51,Iqra,Chaudhry,Male,80,Faisalabad,State Life
+52,Omar,Malik,Female,34,Islamabad,EFU Health
+53,Hira,Iqbal,Female,17,Islamabad,None
+54,Rabia,Chaudhry,Male,2,Lahore,Adamjee
+55,Talha,Hussain,Male,69,Karachi,EFU Health
+56,Noor,Hussain,Female,9,Karachi,EFU Health
+57,Hira,Chaudhry,Female,70,Multan,None
+58,Ayesha,Ali,Male,71,Islamabad,Jubilee
+59,Amna,Ali,Male,14,Islamabad,None
+60,Omar,Malik,Female,78,Multan,EFU Health
+61,Bilal,Khan,Female,65,Lahore,Adamjee
+62,Ahmed,Raza,Female,36,Karachi,State Life
+63,Saad,Butt,Female,21,Multan,None
+64,Ayesha,Ahmed,Female,72,Multan,State Life
+65,Noor,Chaudhry,Male,70,Faisalabad,State Life
+66,Fatima,Hussain,Male,56,Islamabad,EFU Health
+67,Zainab,Ahmed,Male,46,Islamabad,EFU Health
+68,Hassan,Malik,Female,80,Karachi,None
+69,Maryam,Raza,Male,53,Rawalpindi,State Life
+70,Ayesha,Shah,Male,35,Lahore,EFU Health
+71,Saad,Raza,Female,29,Islamabad,EFU Health
+72,Usman,Shah,Male,29,Islamabad,State Life
+73,Noor,Butt,Female,9,Rawalpindi,Jubilee
+74,Bilal,Ali,Female,4,Faisalabad,State Life
+75,Rabia,Shah,Female,5,Islamabad,State Life
+76,Talha,Ahmed,Female,56,Rawalpindi,None
+77,Iqra,Khan,Male,33,Faisalabad,State Life
+78,Ali,Raza,Male,47,Faisalabad,Adamjee
+79,Hira,Butt,Female,85,Islamabad,State Life
+80,Hira,Butt,Female,42,Karachi,Adamjee
+81,Hamza,Ali,Male,54,Faisalabad,None
+82,Ahmed,Hussain,Female,52,Islamabad,None
+83,Rabia,Raza,Male,56,Rawalpindi,None
+84,Usman,Butt,Female,57,Rawalpindi,None
+85,Hira,Butt,Male,85,Multan,State Life
+86,Hira,Malik,Female,12,Karachi,EFU Health
+87,Zainab,Iqbal,Male,4,Faisalabad,State Life
+88,Shahzaib,Malik,Male,59,Multan,Adamjee
+89,Zainab,Ali,Female,64,Multan,Adamjee
+90,Zainab,Ali,Male,14,Multan,Adamjee
+91,Zainab,Ahmed,Female,7,Rawalpindi,None
+92,Talha,Butt,Male,60,Faisalabad,None
+93,Talha,Shah,Female,57,Faisalabad,None
+94,Mahnoor,Iqbal,Female,21,Islamabad,None
+95,Talha,Iqbal,Male,82,Multan,Jubilee
+96,Ali,Hussain,Male,36,Karachi,Adamjee
+97,Amna,Ahmed,Female,43,Karachi,Jubilee
+98,Hassan,Malik,Male,30,Lahore,Adamjee
+99,Amna,Iqbal,Female,53,Rawalpindi,Jubilee
+100,Hamza,Chaudhry,Male,27,Multan,Adamjee
+101,Mahnoor,Khan,Male,74,Islamabad,Adamjee
+102,Amna,Butt,Female,50,Faisalabad,Adamjee
+103,Bilal,Shah,Male,63,Rawalpindi,EFU Health
+104,Hamza,Ali,Male,50,Rawalpindi,Jubilee
+105,Ahmed,Shah,Male,80,Faisalabad,None
+106,Iqra,Ali,Male,11,Rawalpindi,None
+107,Hamza,Raza,Male,7,Karachi,Jubilee
+108,Hamza,Hussain,Female,42,Rawalpindi,Jubilee
+109,Ahmed,Butt,Female,11,Lahore,Adamjee
+110,Ali,Khan,Female,29,Lahore,None
+111,Rabia,Ali,Male,26,Karachi,State Life
+112,Ayesha,Chaudhry,Male,61,Karachi,None
+113,Maryam,Chaudhry,Female,33,Faisalabad,Jubilee
+114,Ayesha,Chaudhry,Male,21,Lahore,Jubilee
+115,Hamza,Shah,Female,74,Multan,None
+116,Zainab,Ahmed,Male,10,Multan,None
+117,Shahzaib,Khan,Female,77,Islamabad,State Life
+118,Ali,Butt,Female,85,Multan,Jubilee
+119,Mahnoor,Ahmed,Female,2,Rawalpindi,Adamjee
+120,Hassan,Shah,Female,82,Karachi,Adamjee
+121,Mahnoor,Iqbal,Female,79,Rawalpindi,None
+122,Ali,Hussain,Female,42,Rawalpindi,EFU Health
+123,Rabia,Shah,Male,60,Islamabad,None
+124,Maryam,Iqbal,Male,64,Karachi,Jubilee
+125,Bilal,Chaudhry,Female,34,Multan,Jubilee
+126,Talha,Malik,Female,72,Lahore,State Life
+127,Amna,Malik,Male,53,Multan,Adamjee
+128,Mahnoor,Iqbal,Female,83,Lahore,None
+129,Hamza,Malik,Male,38,Islamabad,EFU Health
+130,Talha,Raza,Female,61,Rawalpindi,None
+131,Saad,Hussain,Female,46,Islamabad,None
+132,Usman,Raza,Female,30,Lahore,State Life
+133,Mahnoor,Hussain,Male,25,Multan,EFU Health
+134,Hira,Malik,Female,13,Islamabad,EFU Health
+135,Amna,Ali,Male,39,Islamabad,State Life
+136,Hira,Ali,Male,7,Multan,None
+137,Shahzaib,Hussain,Female,14,Rawalpindi,State Life
+138,Maryam,Khan,Female,57,Islamabad,Jubilee
+139,Hamza,Iqbal,Female,15,Lahore,State Life
+140,Shahzaib,Hussain,Male,20,Lahore,EFU Health
+141,Iqra,Chaudhry,Male,16,Faisalabad,None
+142,Saad,Iqbal,Male,67,Islamabad,Adamjee
+143,Rabia,Khan,Female,40,Faisalabad,None
+144,Usman,Hussain,Male,27,Multan,None
+145,Maryam,Butt,Male,21,Lahore,EFU Health
+146,Saad,Chaudhry,Male,1,Rawalpindi,Adamjee
+147,Hira,Hussain,Female,5,Multan,EFU Health
+148,Zainab,Hussain,Female,10,Multan,None
+149,Amna,Malik,Male,55,Multan,State Life
+150,Ali,Khan,Male,35,Karachi,EFU Health
+151,Shahzaib,Hussain,Female,77,Rawalpindi,None
+152,Hira,Shah,Male,60,Islamabad,None
+153,Rabia,Khan,Female,57,Rawalpindi,State Life
+154,Ahmed,Ahmed,Female,78,Karachi,Jubilee
+155,Fatima,Ali,Male,35,Rawalpindi,None
+156,Shahzaib,Shah,Female,36,Multan,EFU Health
+157,Noor,Shah,Female,12,Islamabad,Adamjee
+158,Omar,Shah,Female,14,Multan,EFU Health
+159,Hamza,Butt,Female,37,Lahore,None
+160,Bilal,Raza,Female,12,Lahore,Jubilee
+161,Amna,Iqbal,Female,66,Rawalpindi,State Life
+162,Noor,Chaudhry,Male,25,Rawalpindi,None
+163,Bilal,Butt,Female,7,Karachi,EFU Health
+164,Mahnoor,Ahmed,Female,57,Lahore,None
+165,Amna,Khan,Male,21,Faisalabad,Jubilee
+166,Ayesha,Iqbal,Female,12,Lahore,EFU Health
+167,Hira,Butt,Male,64,Multan,None
+168,Mahnoor,Malik,Female,54,Rawalpindi,Adamjee
+169,Rabia,Butt,Male,50,Multan,EFU Health
+170,Iqra,Raza,Male,9,Faisalabad,Jubilee
+171,Hira,Chaudhry,Female,1,Faisalabad,Jubilee
+172,Amna,Iqbal,Female,20,Islamabad,Adamjee
+173,Hamza,Iqbal,Female,71,Islamabad,None
+174,Hamza,Malik,Male,31,Rawalpindi,None
+175,Mahnoor,Shah,Male,41,Rawalpindi,None
+176,Hassan,Butt,Male,64,Faisalabad,State Life
+177,Ayesha,Butt,Female,13,Rawalpindi,Adamjee
+178,Hassan,Ahmed,Male,19,Rawalpindi,Adamjee
+179,Hamza,Ahmed,Female,44,Islamabad,None
+180,Mahnoor,Butt,Female,41,Lahore,None
+181,Hira,Malik,Male,31,Multan,None
+182,Ayesha,Iqbal,Male,56,Karachi,State Life
+183,Omar,Khan,Female,4,Islamabad,State Life
+184,Hassan,Malik,Female,48,Faisalabad,Adamjee
+185,Maryam,Ali,Female,73,Karachi,None
+186,Rabia,Malik,Male,79,Rawalpindi,Adamjee
+187,Bilal,Iqbal,Male,30,Islamabad,Adamjee
+188,Amna,Ali,Male,60,Lahore,Jubilee
+189,Hira,Shah,Female,45,Multan,None
+190,Usman,Shah,Female,59,Rawalpindi,Jubilee
+191,Shahzaib,Raza,Male,31,Faisalabad,Adamjee
+192,Hamza,Hussain,Female,38,Lahore,State Life
+193,Mahnoor,Hussain,Male,78,Karachi,None
+194,Usman,Chaudhry,Female,29,Islamabad,None
+195,Fatima,Hussain,Male,81,Rawalpindi,State Life
+196,Hassan,Ahmed,Male,75,Islamabad,Jubilee
+197,Usman,Ali,Female,54,Faisalabad,EFU Health
+198,Bilal,Ali,Female,68,Islamabad,None
+199,Omar,Ahmed,Female,38,Rawalpindi,None
+200,Hamza,Butt,Male,19,Islamabad,EFU Health
+201,Bilal,Butt,Male,51,Lahore,State Life
+202,Bilal,Chaudhry,Female,48,Rawalpindi,None
+203,Zainab,Iqbal,Female,14,Lahore,None
+204,Ali,Iqbal,Female,79,Multan,EFU Health
+205,Ayesha,Ali,Female,84,Lahore,Adamjee
+206,Ayesha,Ahmed,Male,39,Karachi,Adamjee
+207,Noor,Butt,Male,50,Rawalpindi,Adamjee
+208,Ayesha,Iqbal,Male,54,Faisalabad,None
+209,Noor,Malik,Female,36,Rawalpindi,State Life
+210,Ayesha,Raza,Female,31,Faisalabad,Jubilee
+211,Bilal,Malik,Female,8,Lahore,Adamjee
+212,Usman,Chaudhry,Female,12,Lahore,None
+213,Hassan,Chaudhry,Male,43,Karachi,EFU Health
+214,Shahzaib,Malik,Male,71,Karachi,EFU Health
+215,Ahmed,Hussain,Female,19,Karachi,None
+216,Maryam,Ahmed,Male,70,Multan,Jubilee
+217,Noor,Malik,Male,17,Faisalabad,State Life
+218,Bilal,Khan,Female,3,Karachi,EFU Health
+219,Ali,Iqbal,Female,68,Rawalpindi,State Life
+220,Ayesha,Iqbal,Female,66,Faisalabad,None
+221,Talha,Hussain,Male,79,Rawalpindi,State Life
+222,Hamza,Shah,Male,8,Multan,Adamjee
+223,Saad,Ahmed,Male,63,Lahore,None
+224,Ali,Ali,Female,78,Islamabad,EFU Health
+225,Talha,Hussain,Female,49,Rawalpindi,None
+226,Ayesha,Butt,Female,13,Multan,None
+227,Zainab,Shah,Male,56,Islamabad,Adamjee
+228,Ayesha,Raza,Female,52,Rawalpindi,Adamjee
+229,Hassan,Iqbal,Female,33,Lahore,Jubilee
+230,Iqra,Ahmed,Male,11,Multan,State Life
+231,Fatima,Chaudhry,Female,17,Faisalabad,None
+232,Noor,Shah,Female,16,Multan,Adamjee
+233,Hira,Raza,Male,37,Lahore,None
+234,Mahnoor,Malik,Male,20,Lahore,None
+235,Ayesha,Hussain,Female,72,Faisalabad,Jubilee
+236,Rabia,Chaudhry,Male,55,Multan,None
+237,Bilal,Khan,Male,78,Karachi,None
+238,Noor,Khan,Female,40,Karachi,Jubilee
+239,Hamza,Ahmed,Male,73,Karachi,None
+240,Talha,Malik,Male,12,Rawalpindi,None
+241,Maryam,Raza,Female,59,Islamabad,Jubilee
+242,Ali,Khan,Female,73,Karachi,None
+243,Ali,Hussain,Male,80,Rawalpindi,State Life
+244,Saad,Shah,Female,63,Islamabad,None
+245,Noor,Shah,Male,66,Lahore,State Life
+246,Talha,Hussain,Female,76,Lahore,Adamjee
+247,Fatima,Khan,Male,51,Karachi,None
+248,Bilal,Hussain,Female,28,Islamabad,EFU Health
+249,Iqra,Ali,Male,1,Karachi,Adamjee
+250,Zainab,Butt,Female,69,Faisalabad,None
+251,Fatima,Shah,Female,10,Lahore,Adamjee
+252,Shahzaib,Shah,Female,10,Faisalabad,Jubilee
+253,Hira,Ahmed,Female,82,Rawalpindi,Adamjee
+254,Rabia,Iqbal,Male,42,Multan,EFU Health
+255,Ayesha,Malik,Female,12,Rawalpindi,Adamjee
+256,Hamza,Hussain,Female,68,Multan,State Life
+257,Maryam,Ahmed,Female,29,Faisalabad,Jubilee
+258,Usman,Raza,Male,68,Islamabad,None
+259,Hassan,Hussain,Male,31,Karachi,State Life
+260,Ali,Ali,Male,78,Multan,EFU Health
+261,Shahzaib,Iqbal,Female,60,Multan,None
+262,Hassan,Iqbal,Female,81,Lahore,Jubilee
+263,Hira,Hussain,Female,57,Faisalabad,None
+264,Ali,Hussain,Male,46,Rawalpindi,None
+265,Noor,Hussain,Female,5,Lahore,State Life
+266,Talha,Shah,Male,79,Rawalpindi,None
+267,Usman,Raza,Male,58,Faisalabad,None
+268,Fatima,Iqbal,Female,65,Lahore,EFU Health
+269,Maryam,Khan,Female,11,Karachi,None
+270,Talha,Chaudhry,Female,57,Karachi,None
+271,Hamza,Shah,Female,48,Islamabad,Jubilee
+272,Omar,Ahmed,Male,81,Islamabad,None
+273,Hamza,Hussain,Male,72,Islamabad,None
+274,Shahzaib,Ali,Male,43,Islamabad,State Life
+275,Hamza,Ali,Female,84,Faisalabad,None
+276,Hamza,Raza,Male,40,Karachi,None
+277,Iqra,Butt,Male,83,Islamabad,None
+278,Maryam,Malik,Male,47,Islamabad,Jubilee
+279,Hassan,Ali,Female,25,Lahore,EFU Health
+280,Amna,Butt,Female,13,Lahore,None
+281,Rabia,Shah,Female,80,Karachi,EFU Health
+282,Rabia,Ali,Male,24,Multan,None
+283,Noor,Malik,Female,6,Rawalpindi,Adamjee
+284,Amna,Malik,Female,58,Islamabad,EFU Health
+285,Shahzaib,Iqbal,Female,25,Rawalpindi,Jubilee
+286,Talha,Shah,Female,49,Karachi,None
+287,Bilal,Khan,Male,78,Multan,EFU Health
+288,Ayesha,Butt,Female,48,Lahore,None
+289,Bilal,Iqbal,Female,11,Faisalabad,EFU Health
+290,Zainab,Iqbal,Male,56,Islamabad,State Life
+291,Hamza,Butt,Male,54,Islamabad,State Life
+292,Noor,Malik,Male,50,Lahore,State Life
+293,Omar,Ali,Female,13,Karachi,None
+294,Hassan,Iqbal,Male,37,Rawalpindi,Adamjee
+295,Bilal,Malik,Male,11,Karachi,State Life
+296,Zainab,Hussain,Female,15,Lahore,Jubilee
+297,Rabia,Iqbal,Male,31,Lahore,Adamjee
+298,Amna,Khan,Male,64,Multan,None
+299,Iqra,Khan,Male,19,Faisalabad,Jubilee
+300,Iqra,Ali,Female,31,Multan,None
