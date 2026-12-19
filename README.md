@@ -21,5 +21,5 @@ GROUP BY, JOIN (including 3-table joins), percentage calculations, CASE WHEN age
 HAVING, subqueries, DATE functions (MONTH, DAYNAME), CONCAT, LIMIT, RANK() window function.
 
 ## Files
-- `queries.sql` — all 15 questions with queries and findings
+- `clinic-sql-project.sql` — all 15 questions with queries and findings
 - CSV files — source data
